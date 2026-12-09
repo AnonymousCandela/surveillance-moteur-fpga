@@ -22,6 +22,7 @@ Université du Québec en Outaouais · Baccalauréat en génie informatique · �
 - [Firmware Arduino](#firmware-arduino)
 - [Calibration](#calibration)
 - [Défis rencontrés](#défis-rencontrés)
+- [Montage réel](#montage-réel)
 - [Contenu du dépôt](#contenu-du-dépôt)
 - [Ouvrir le projet](#ouvrir-le-projet)
 
@@ -141,7 +142,7 @@ flowchart TD
 
 ## Calibration
 
-Le classeur `Calibration_GEN5001_ordonnee (1).xlsx` regroupe la campagne de mesures sur le banc de charge :
+Le classeur `Calibration_GEN5001_ordonnee.xlsx` regroupe la campagne de mesures sur le banc de charge :
 
 - **Données brutes** : dix séries appariées par palier de charge.
 - **Séries établies** : retrait uniforme de la phase de démarrage. On écarte les échantillons antérieurs au premier qui atteint 95 % de la médiane des 100 derniers.
@@ -156,6 +157,15 @@ Le classeur `Calibration_GEN5001_ordonnee (1).xlsx` regroupe la campagne de mesu
    - Leçon : une simulation fonctionnelle réussie ne garantit pas le fonctionnement sur le matériel.
 2. **Oscillation NORMAL ↔ DÉGRADÉ en régime nominal.** Le courant sortait parfois de la plage calibrée quand les conditions expérimentales variaient. Le filtre de confirmation atténue le problème, et une **hystérésis** sur les seuils est identifiée comme amélioration future.
 
+## Montage réel
+
+| Banc d'essai complet |
+|:---:|
+| [![Banc d'essai : FPGA DE1-SoC, Arduino Mega 2560 et motoréducteurs GB37 couplés](medias/banc_complet.jpg)](medias/apercu_banc_quartus_arduino.mp4) |
+| FPGA DE1-SoC (à gauche), Arduino Mega 2560 et les deux motoréducteurs GB37 couplés mécaniquement (à droite) |
+
+▶️ [Vidéo d'aperçu (10 s)](medias/apercu_banc_quartus_arduino.mp4) : le banc, la compilation du classifieur dans Quartus Prime et le moniteur série de l'Arduino.
+
 ## Contenu du dépôt
 
 | Fichier | Description |
@@ -165,8 +175,9 @@ Le classeur `Calibration_GEN5001_ordonnee (1).xlsx` regroupe la campagne de mesu
 | [`quartus/`](quartus/) | Fichiers de projet Quartus (`.qpf`, `.qsf` avec l'assignation des broches) |
 | `Codage_FPGA_complet.qar` | Archive complète du projet Quartus Prime, telle que livrée |
 | `GEN5001_arduino_complet.ino` | Firmware de l'Arduino Mega 2560 |
-| `Calibration_GEN5001_ordonnee (1).xlsx` | Données et analyse de la campagne de calibration |
-| `Rapport_Stage_GEN5001_Tahoc_Wokam_Durrice_Lea (1).pdf` | Rapport final de stage (20 pages) |
+| `Calibration_GEN5001_ordonnee.xlsx` | Données et analyse de la campagne de calibration |
+| `Rapport_Stage_GEN5001_Tahoc_Wokam_Durrice_Lea.pdf` | Rapport final de stage (20 pages) |
+| `medias/` | Photo du banc et vidéo d'aperçu |
 
 ## Ouvrir le projet
 
