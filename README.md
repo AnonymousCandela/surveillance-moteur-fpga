@@ -159,12 +159,16 @@ Le classeur `Calibration_GEN5001_ordonnee.xlsx` regroupe la campagne de mesures 
 
 ## Montage réel
 
-| Banc d'essai complet |
-|:---:|
-| [![Banc d'essai : FPGA DE1-SoC, Arduino Mega 2560 et motoréducteurs GB37 couplés](medias/banc_complet.jpg)](medias/apercu_banc_quartus_arduino.mp4) |
-| FPGA DE1-SoC (à gauche), Arduino Mega 2560 et les deux motoréducteurs GB37 couplés mécaniquement (à droite) |
+| Vue de dessus | Vue rapprochée | Vue de côté |
+|:---:|:---:|:---:|
+| ![Banc vu de dessus](medias/banc_vue_dessus.jpg) | ![Banc vu de près](medias/banc_vue_rapprochee.jpg) | ![Banc vu de côté](medias/banc_vue_angle.jpg) |
 
-▶️ [Vidéo d'aperçu (10 s)](medias/apercu_banc_quartus_arduino.mp4) : le banc, la compilation du classifieur dans Quartus Prime et le moniteur série de l'Arduino.
+FPGA DE1-SoC (à gauche), Arduino Mega 2560 avec le pilote de moteur et les DEL d'état (en haut), et les deux motoréducteurs GB37 couplés mécaniquement (à droite) : le premier est surveillé, le second sert de génératrice pour appliquer la charge.
+
+**Vidéos**
+
+- ▶️ [Démonstration du banc en fonctionnement (3 min 30)](medias/demo_banc_complet.mp4) : banc alimenté par l'alimentation de laboratoire, moniteur série de l'Arduino et DEL d'état.
+- ▶️ [Aperçu rapide (10 s)](medias/apercu_banc_quartus_arduino.mp4) : le banc, la compilation du classifieur dans Quartus Prime et le moniteur série.
 
 ## Contenu du dépôt
 
@@ -177,7 +181,7 @@ Le classeur `Calibration_GEN5001_ordonnee.xlsx` regroupe la campagne de mesures 
 | `GEN5001_arduino_complet.ino` | Firmware de l'Arduino Mega 2560 |
 | `Calibration_GEN5001_ordonnee.xlsx` | Données et analyse de la campagne de calibration |
 | `Rapport_Stage_GEN5001_Tahoc_Wokam_Durrice_Lea.pdf` | Rapport final de stage (20 pages) |
-| `medias/` | Photo du banc et vidéo d'aperçu |
+| `medias/` | Photos du banc d'essai et vidéos de démonstration |
 
 ## Ouvrir le projet
 
