@@ -178,11 +178,11 @@ FPGA DE1-SoC (à gauche), Arduino Mega 2560 avec le pilote de moteur et les DEL 
 
 **Vidéos**
 
-Démonstration complète du banc en fonctionnement (3 min 30) :
+Démonstration complète du banc en fonctionnement (2 min 55, avec le son) :
 
-https://github.com/user-attachments/assets/1fd0841e-57c2-4b7a-acf3-c0d0ed88a4b2
+https://github.com/user-attachments/assets/574aaef7-de11-4dc0-97e0-b00ef2b3329e
 
-- ▶️ [Démonstration du banc en fonctionnement (3 min 30)](medias/demo_banc_complet.mp4) : banc alimenté par l'alimentation de laboratoire, moniteur série de l'Arduino et DEL d'état.
+- ▶️ [Démonstration du banc en fonctionnement (2 min 55)](medias/demo_banc_complet.mp4) : banc alimenté par l'alimentation de laboratoire, moniteur série de l'Arduino et DEL d'état.
 - ▶️ [Aperçu rapide (10 s)](medias/apercu_banc_quartus_arduino.mp4) : le banc, la compilation du classifieur dans Quartus Prime et le moniteur série.
 
 ## Contenu du dépôt
