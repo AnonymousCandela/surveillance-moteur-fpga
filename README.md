@@ -10,6 +10,7 @@
 
 Projet réalisé dans le cadre du stage **GEN5001 — Stage en milieu de travail I**
 Université du Québec en Outaouais · Baccalauréat en génie informatique · Été 2026
+---
 
 ## English summary
 
