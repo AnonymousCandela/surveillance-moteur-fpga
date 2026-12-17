@@ -21,7 +21,7 @@ Design: thresholds calibrated from ten measurement series (±2σ); 3-sample conf
 Lesson learned: frames that passed simulation failed on hardware until a two-flip-flop synchronizer and a baud-divider fix were added.
 Tools: VHDL, Quartus Prime, Arduino IDE, ACS712 current sensor, quadrature encoder.
 
-Work-term internship project (GEN5001), Université du Québec en Outaouais, Summer 2026. Demo videos in medias/
+Work-term internship project (GEN5001), Université du Québec en Outaouais, Summer 2026. Demo videos in medias
 ---
 
 ## Sommaire
