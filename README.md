@@ -11,7 +11,7 @@
 Projet réalisé dans le cadre du stage **GEN5001 — Stage en milieu de travail I**
 Université du Québec en Outaouais · Baccalauréat en génie informatique · Été 2026
 
-English summary
+## English summary
 
 Real-time embedded system that classifies a DC motor's health as NORMAL, DEGRADED or FAULT from its speed and current. An Arduino Mega 2560 handles acquisition, proportional speed control and an independent 2 A safety cut-off, while a DE1-SoC FPGA (Cyclone V) runs the classifier in VHDL and returns the state over a checksummed 115,200-baud UART link at 10 Hz (5 V ↔ 3.3 V level shifting).
 
